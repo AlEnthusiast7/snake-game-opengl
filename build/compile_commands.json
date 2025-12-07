@@ -1,0 +1,50 @@
+[
+{
+  "directory": "C:/Users/Basaa/code/opengl/snakeGame/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -IC:/Users/Basaa/code/opengl/snakeGame/lib/glad/include -IC:/Users/Basaa/code/opengl/snakeGame/lib/glfw/include -IC:/Users/Basaa/code/opengl/snakeGame/src -IC:/Users/Basaa/code/opengl/snakeGame/lib -std=gnu++17 -o CMakeFiles\\snakeGame.dir\\src\\main.cpp.obj -c C:\\Users\\Basaa\\code\\opengl\\snakeGame\\src\\main.cpp",
+  "file": "C:\\Users\\Basaa\\code\\opengl\\snakeGame\\src\\main.cpp",
+  "output": "CMakeFiles\\snakeGame.dir\\src\\main.cpp.obj"
+},
+{
+  "directory": "C:/Users/Basaa/code/opengl/snakeGame/build",
+  "command": "C:\\msys64\\mingw64\\bin\\cc.exe -IC:/Users/Basaa/code/opengl/snakeGame/lib/glad/include -IC:/Users/Basaa/code/opengl/snakeGame/lib/glfw/include -IC:/Users/Basaa/code/opengl/snakeGame/src -IC:/Users/Basaa/code/opengl/snakeGame/lib -o CMakeFiles\\snakeGame.dir\\lib\\glad\\src\\glad.c.obj -c C:\\Users\\Basaa\\code\\opengl\\snakeGame\\lib\\glad\\src\\glad.c",
+  "file": "C:\\Users\\Basaa\\code\\opengl\\snakeGame\\lib\\glad\\src\\glad.c",
+  "output": "CMakeFiles\\snakeGame.dir\\lib\\glad\\src\\glad.c.obj"
+},
+{
+  "directory": "C:/Users/Basaa/code/opengl/snakeGame/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -IC:/Users/Basaa/code/opengl/snakeGame/lib/glad/include -IC:/Users/Basaa/code/opengl/snakeGame/lib/glfw/include -IC:/Users/Basaa/code/opengl/snakeGame/src -IC:/Users/Basaa/code/opengl/snakeGame/lib -std=gnu++17 -o CMakeFiles\\snakeGame.dir\\src\\shader.cpp.obj -c C:\\Users\\Basaa\\code\\opengl\\snakeGame\\src\\shader.cpp",
+  "file": "C:\\Users\\Basaa\\code\\opengl\\snakeGame\\src\\shader.cpp",
+  "output": "CMakeFiles\\snakeGame.dir\\src\\shader.cpp.obj"
+},
+{
+  "directory": "C:/Users/Basaa/code/opengl/snakeGame/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -IC:/Users/Basaa/code/opengl/snakeGame/lib/glad/include -IC:/Users/Basaa/code/opengl/snakeGame/lib/glfw/include -IC:/Users/Basaa/code/opengl/snakeGame/src -IC:/Users/Basaa/code/opengl/snakeGame/lib -std=gnu++17 -o CMakeFiles\\snakeGame.dir\\src\\stb_image.cpp.obj -c C:\\Users\\Basaa\\code\\opengl\\snakeGame\\src\\stb_image.cpp",
+  "file": "C:\\Users\\Basaa\\code\\opengl\\snakeGame\\src\\stb_image.cpp",
+  "output": "CMakeFiles\\snakeGame.dir\\src\\stb_image.cpp.obj"
+},
+{
+  "directory": "C:/Users/Basaa/code/opengl/snakeGame/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -IC:/Users/Basaa/code/opengl/snakeGame/lib/glad/include -IC:/Users/Basaa/code/opengl/snakeGame/lib/glfw/include -IC:/Users/Basaa/code/opengl/snakeGame/src -IC:/Users/Basaa/code/opengl/snakeGame/lib -std=gnu++17 -o CMakeFiles\\snakeGame.dir\\src\\texture.cpp.obj -c C:\\Users\\Basaa\\code\\opengl\\snakeGame\\src\\texture.cpp",
+  "file": "C:\\Users\\Basaa\\code\\opengl\\snakeGame\\src\\texture.cpp",
+  "output": "CMakeFiles\\snakeGame.dir\\src\\texture.cpp.obj"
+},
+{
+  "directory": "C:/Users/Basaa/code/opengl/snakeGame/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -IC:/Users/Basaa/code/opengl/snakeGame/lib/glad/include -IC:/Users/Basaa/code/opengl/snakeGame/lib/glfw/include -IC:/Users/Basaa/code/opengl/snakeGame/src -IC:/Users/Basaa/code/opengl/snakeGame/lib -std=gnu++17 -o CMakeFiles\\snakeGame.dir\\src\\snake.cpp.obj -c C:\\Users\\Basaa\\code\\opengl\\snakeGame\\src\\snake.cpp",
+  "file": "C:\\Users\\Basaa\\code\\opengl\\snakeGame\\src\\snake.cpp",
+  "output": "CMakeFiles\\snakeGame.dir\\src\\snake.cpp.obj"
+},
+{
+  "directory": "C:/Users/Basaa/code/opengl/snakeGame/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -IC:/Users/Basaa/code/opengl/snakeGame/lib/glad/include -IC:/Users/Basaa/code/opengl/snakeGame/lib/glfw/include -IC:/Users/Basaa/code/opengl/snakeGame/src -IC:/Users/Basaa/code/opengl/snakeGame/lib -std=gnu++17 -o CMakeFiles\\snakeGame.dir\\src\\fruit.cpp.obj -c C:\\Users\\Basaa\\code\\opengl\\snakeGame\\src\\fruit.cpp",
+  "file": "C:\\Users\\Basaa\\code\\opengl\\snakeGame\\src\\fruit.cpp",
+  "output": "CMakeFiles\\snakeGame.dir\\src\\fruit.cpp.obj"
+},
+{
+  "directory": "C:/Users/Basaa/code/opengl/snakeGame/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -IC:/Users/Basaa/code/opengl/snakeGame/lib/glad/include -IC:/Users/Basaa/code/opengl/snakeGame/lib/glfw/include -IC:/Users/Basaa/code/opengl/snakeGame/src -IC:/Users/Basaa/code/opengl/snakeGame/lib -std=gnu++17 -o CMakeFiles\\snakeGame.dir\\src\\game.cpp.obj -c C:\\Users\\Basaa\\code\\opengl\\snakeGame\\src\\game.cpp",
+  "file": "C:\\Users\\Basaa\\code\\opengl\\snakeGame\\src\\game.cpp",
+  "output": "CMakeFiles\\snakeGame.dir\\src\\game.cpp.obj"
+}
+]
