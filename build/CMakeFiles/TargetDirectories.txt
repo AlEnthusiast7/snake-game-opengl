@@ -1,3 +1,0 @@
-C:/Users/Basaa/code/opengl/snakeGame/build/CMakeFiles/snakeGame.dir
-C:/Users/Basaa/code/opengl/snakeGame/build/CMakeFiles/edit_cache.dir
-C:/Users/Basaa/code/opengl/snakeGame/build/CMakeFiles/rebuild_cache.dir
